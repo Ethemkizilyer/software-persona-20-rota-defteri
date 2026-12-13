@@ -3,7 +3,7 @@
 Gezilecek yerleri kaydetmek ve ziyaret durumunu takip etmek için geliştirilmiş tek sayfalı web uygulaması. Yer adı, şehir ve kısa not ile kayıt oluşturabilir; kayıtları düzenleyebilir, silebilir, arayabilir ve ziyaret edildi olarak işaretleyebilirsiniz.
 
 **Kaynak kod:** https://github.com/Ethemkizilyer/software-persona-20-rota-defteri  
-**Canlı yayın:** Netlify veya muadili yayına alındıktan sonra eklenecek.
+**Canlı yayın:** https://storied-figolla-b1c2c3.netlify.app/
 
 ## Çalıştırma
 
